@@ -1,5 +1,3 @@
-const publicUrl = process.env.PUBLIC_URL || '';
-
 export const profile = {
   name: 'Srijita Ghorai',
   firstName: 'Srijita',
@@ -13,7 +11,7 @@ export const profile = {
   phoneHref: '+919038884116',
   github: 'https://github.com/Srijita-31',
   linkedin: 'https://linkedin.com/in/srijita-ghorai',
-  resume: `${publicUrl}/resume.pdf`,
+  resume: process.env.REACT_APP_RESUME_URL || '',
   summary:
     'Software Engineer with hands-on experience in data analysis, research, AI/ML applications, documentation, and process-oriented problem solving. Skilled in analyzing information, preparing clear technical documentation, tracking deliverables, and translating data into actionable insights. Strong communicator with an adaptable, ownership-driven approach to fast-paced environments.',
 };

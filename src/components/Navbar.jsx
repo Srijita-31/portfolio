@@ -61,20 +61,24 @@ const Navbar = () => {
               {link.label}
             </button>
           ))}
-          <a
-            className="btn btn-primary btn-sm nav-mobile-cta"
-            href={profile.resume}
-            download
-            onClick={() => setMenuOpen(false)}
-          >
-            <Download size={16} /> Resume
-          </a>
+          {profile.resume && (
+            <a
+              className="btn btn-primary btn-sm nav-mobile-cta"
+              href={profile.resume}
+              download
+              onClick={() => setMenuOpen(false)}
+            >
+              <Download size={16} /> Resume
+            </a>
+          )}
         </nav>
 
         <div className="nav-actions">
-          <a className="btn btn-ghost btn-sm nav-resume" href={profile.resume} download>
-            <Download size={16} /> Resume
-          </a>
+          {profile.resume && (
+            <a className="btn btn-ghost btn-sm nav-resume" href={profile.resume} download>
+              <Download size={16} /> Resume
+            </a>
+          )}
           <button
             type="button"
             className="nav-toggle"

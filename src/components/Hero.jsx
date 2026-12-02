@@ -47,9 +47,11 @@ const Hero = () => {
             <button type="button" className="btn btn-primary" onClick={() => goTo('projects')}>
               View My Work <ArrowRight size={18} />
             </button>
-            <a className="btn btn-ghost" href={profile.resume} download>
-              Download Resume <Download size={18} />
-            </a>
+            {profile.resume && (
+              <a className="btn btn-ghost" href={profile.resume} download>
+                Download Resume <Download size={18} />
+              </a>
+            )}
           </div>
 
           <div className="hero-meta">
