@@ -21,7 +21,7 @@
     "eject": "react-scripts eject",
     "init-tailwind": "tailwindcss init -p",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build --nojekyll"
   },
   "eslintConfig": {
     "extends": [
