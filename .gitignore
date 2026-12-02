@@ -11,6 +11,9 @@
 # production
 /build
 
+# private resume (do not commit)
+/public/resume.pdf
+
 # misc
 .DS_Store
 .env.local
